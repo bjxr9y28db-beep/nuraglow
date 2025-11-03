@@ -1,0 +1,63 @@
+
+/* إعدادات عامة */
+body {
+  font-family: "Reem Kufi", sans-serif;
+  background-color: #fff6fa;   /* خلفية وردية فاتحة */
+  color: #4b2e4c;              /* لون نص أنثوي داكن */
+  margin: 0;
+  padding: 0;
+}
+
+/* شريط التنقل */
+nav {
+  background-color: #f7c6d9;   /* وردي باهت */
+  padding: 15px;
+  text-align: center;
+  border-bottom: 2px solid #e5a8c0;
+}
+
+nav a {
+  color: #4b2e4c;
+  text-decoration: none;
+  margin: 0 20px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ffffff;
+  background-color: #e5a8c0;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+
+/* العناوين والنص */
+h1 {
+  text-align: center;
+  color: #b23a6f;
+  margin-top: 50px;
+  font-size: 2em;
+}
+
+p {
+  text-align: center;
+  font-size: 1.1em;
+  color: #5c3a57;
+}
+
+/* تحسين شكل الصفحة */
+button, .btn {
+  background-color: #f7c6d9;
+  color: #4b2e4c;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover, .btn:hover {
+  background-color: #e5a8c0;
+  color: white;
+}

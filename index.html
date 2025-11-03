@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <head>
+    meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>nuraglow</title>
+  <style>
+  
+  
+  </style>
+</head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NüraGlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 id="title">NüraGlow ✨</h1>
+    <button id="langBtn">English 🇬🇧</button>
+    <nav>
+     <nav>
+  <a href="index.html">الرئيسية</a>|
+  <a href="products.html">المنتجات</a>|
+  <a href="cart.html">السلة</a>|
+  <a href="brands.html">العلامات التجارية</a>|
+  <a href="contact.html">اتصل بنا</a>|
+  <a href="wishlist.html">قائمه الرغبات</a>|
+  <a href="checkout.html">اتمام الشراء</a>|
+     </nav>
+  </header>
+  <hr>
+  <section>
+    <h2 id="slide-title">جمالك يبدأ من هنا 💋</h2>
+    <p id="slide-text">اكتشفي أحدث منتجات الميكب والعناية بالبشرة من أفضل البراندات العالمية!</p>
+    <p id="slide-rotating">✨ عروض حصرية على Huda Beauty و Rare Beauty و Dior ✨</p>
+    <p><a href="#" id="shop-now">تسوقي الآن 🛍️</a></p>
+  </section>
+  <hr>
+  <footer>
+    <p id="footer-text">© 2025 NüraGlow — جميع الحقوق محفوظة</p>
+  </footer>
+
+
+  <script>
+    let currentLang = "ar";
+    const langBtn = document.getElementById("langBtn");
+
+    const slides = {
+      ar: [
+        "✨ عروض حصرية على Huda Beauty و Rare Beauty و Dior ✨",
+        "💄 خصومات تصل إلى 30% على مستحضرات المكياج 💄",
+        "🌸 اكتشفي روتين العناية بالبشرة المثالي لك 🌸"
+      ],
+      en: [
+        "✨ Exclusive offers on Huda Beauty, Rare Beauty, and Dior ✨",
+        "💄 Up to 30% off on makeup products 💄",
+        "🌸 Discover your perfect skincare routine 🌸"
+      ]
+    };
+
+    let slideIndex = 0;
+    const slideRotating = document.getElementById("slide-rotating");
+
+
+    setInterval(() => {
+      slideIndex = (slideIndex + 1) % slides[currentLang].length;
+      slideRotating.textContent = slides[currentLang][slideIndex];
+    }, 3000);
+
+
+    langBtn.addEventListener("click", () => {
+      if (currentLang === "ar") {
+        document.documentElement.lang = "en";
+        document.documentElement.dir = "ltr";
+        currentLang = "en";
+        langBtn.textContent = "العربية 🇪🇬";
+        document.getElementById("home").textContent = "Home";
+        document.getElementById("brands").textContent = "Brands";
+        document.getElementById("wishlist").textContent = "Wishlist";
+        document.getElementById("cart").textContent = "Cart";
+        document.getElementById("checkout").textContent = "Checkout";
+        document.getElementById("account").textContent = "My Account";
+        document.getElementById("contact").textContent = "Contact Us";
+        document.getElementById("slide-title").textContent = "Your beauty starts here 💋";
+        document.getElementById("slide-text").textContent = "Discover the latest makeup and skincare products from top global brands!";
+        document.getElementById("shop-now").textContent = "Shop Now 🛍️";
+        document.getElementById("footer-text").textContent = "© 2025 NüraGlow — All rights reserved";
+      } else {
+        document.documentElement.lang = "ar";
+        document.documentElement.dir = "rtl";
+        currentLang = "ar";
+        langBtn.textContent = "English 🇬🇧";
+        document.getElementById("home").textContent = "الرئيسية";
+        document.getElementById("brands").textContent = "البراندات";
+        document.getElementById("wishlist").textContent = "قائمة الرغبات";
+        document.getElementById("cart").textContent = "السلة";
+        document.getElementById("checkout").textContent = "إتمام الشراء";
+        document.getElementById("account").textContent = "حسابي";
+        document.getElementById("contact").textContent = "اتصل بنا";
+        document.getElementById("slide-title").textContent = "جمالك يبدأ من هنا 💋";
+        document.getElementById("slide-text").textContent = "اكتشفي أحدث منتجات الميكب والعناية بالبشرة من أفضل البراندات العالمية!";
+        document.getElementById("shop-now").textContent = "تسوقي الآن 🛍️";
+        document.getElementById("footer-text").textContent = "© 2025 NüraGlow — جميع الحقوق محفوظة";
+      }
+
+      slideRotating.textContent = slides[currentLang][slideIndex];
+    });
+  </script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>موقعي الجميل 💕</title>
+
+  <!-- استدعاء الخط من Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- ربط ملف التنسيق -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="products.html">المنتجات</a>
+    <a href="cart.html">السلة</a>
+    <a href="contact.html">اتصل بنا</a>
+  </nav>
+
+  <h1>مرحبًا بك في موقعي 💗</h1>
+  <p>هنا يمكنكِ استعراض منتجاتكِ المفضلة بكل سهولة وأناقة.</p>
+
+</body>
+</html>
+
+
+
+
